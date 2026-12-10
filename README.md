@@ -1,4 +1,4 @@
-<div align="center"> 
+<div align="center">  
 
 <img src="https://raw.githubusercontent.com/cheseecake/cheseecake/refs/heads/main/assets/banner.png" alt="banner" width="850" />
 
